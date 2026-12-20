@@ -1,0 +1,25 @@
+# ROMs e arquivos do jogo original — nunca versionar
+*.nds
+*.3ds
+*.cia
+ROM.TOC
+ROM.WAD
+game.pak
+extraido/
+rom/
+
+# Saves e estados de emulador
+*.sav
+*.dsv
+*.duc
+*.mln
+*.state
+*.ss*
+
+# Temporários
+__pycache__/
+*.pyc
+*_tmp*
+*.bak
+.DS_Store
+Thumbs.db

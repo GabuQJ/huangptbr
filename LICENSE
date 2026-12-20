@@ -1,0 +1,37 @@
+MIT License
+
+Copyright (c) 2026 GabuQJ
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+AVISO IMPORTANTE / IMPORTANT NOTICE
+
+A licença acima se aplica apenas ao trabalho de tradução de fã contido neste
+repositório: os textos traduzidos para português brasileiro, os scripts em
+tools/, a documentação e o patch de tradução.
+
+Ela NÃO se aplica ao jogo Grand Theft Auto: Chinatown Wars nem a qualquer
+arquivo original dele. O jogo, seus textos originais, fontes, gráficos e
+demais ativos pertencem à Rockstar Games / Take-Two Interactive. Nenhum
+arquivo do jogo original está incluído neste repositório, e o patch só
+funciona aplicado sobre uma ROM que o usuário já possua. Este é um projeto
+de fã, sem afiliação com a Rockstar Games, a Take-Two Interactive ou a
+Nintendo.
