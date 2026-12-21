@@ -3,6 +3,11 @@
 Tradução de fã, completa, de **Grand Theft Auto: Chinatown Wars** (Nintendo DS)
 para o português brasileiro, distribuída como patch xdelta.
 
+**Transparência:** este projeto foi feito com assistência de inteligência
+artificial — na engenharia reversa dos formatos, na tradução dos textos e na
+validação em emulador — conduzido e revisado por **GabuQJ** em cada etapa.
+Detalhes na seção [Créditos](#créditos).
+
 > ⚠️ **Este repositório NÃO contém o jogo.** Ele contém apenas o patch de
 > tradução, os textos traduzidos e as ferramentas usadas. Você precisa da sua
 > própria ROM do jogo para aplicar. Este é um projeto de fã, sem qualquer
